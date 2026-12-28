@@ -1,0 +1,6 @@
+{
+  "name": "INTERSHOCK NETWORKS — Infraestructura y Telecomunicaciones",
+  "description": "Conectamos ISPs, empresas y operadores mediante infraestructura de telecomunicaciones de alta capacidad en Quintana Roo. Internet dedicado, transporte de datos, IP Transit y fibra óptica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
